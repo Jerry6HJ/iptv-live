@@ -4,8 +4,6 @@
 
 # --- 香港 · TVB / myTV SUPER ---
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/翡翠台.png" group-title="港澳台",翡翠台
-http://120.198.95.220:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 group-title="港澳台",翡翠台
 https://caonima.898757.xyz/l/zNYL1MPNjlKJGYdGmloI2j5BX4D0kTiUFf3kTYsRVpvqzF7sLJkZiFZSV4hNCJnK/index.m3u8
 #EXTINF:-1 group-title="港澳台",明珠台
 https://caonima.898757.xyz/l/oMGay3bMP96dEkWz5ba1ek59Ukylp44SWYDNTwoH7sW7YCUG4cWMAQWdNiRAZqqL/index.m3u8
